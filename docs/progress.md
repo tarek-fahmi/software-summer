@@ -4,7 +4,7 @@
 
 ## Status
 
-Gate D remains **HOLD**. Review through Software Summer `main` at `80a54aa` found planning and repository guidance added since `8a6a150`, with no new buyer evidence, sample provenance, substitute result, budget decision or dated founder approval. The **57.5/100** hypothesis score stands and the observed score remains unknown. The timed interview and blank evidence record are ready for founder use. The submitted buyer interview template contained only placeholders. Interview completion is unverified and no benchmark result was supplied. [Dated gate review](discovery/gate-d.md) · [Interview guide](discovery/buyer-interview-guide.md) · [Five-order mock](discovery/five-order-mock-report.md)
+Gate D remains **HOLD** after review of the recovered discovery handoff. The synthetic packet illustrates the proposed verification job. The last submission was a blank interview template, and the repository and session material yielded no completed interview record or dated founder approval. Interview completion, a recurring gap in current controls, timely aligned exports, comparative advantage and buyer economics remain unverified. The **57.5/100** planning hypothesis stands and the observed score remains unknown. [Dated gate review](discovery/gate-d.md) · [Interview guide](discovery/buyer-interview-guide.md) · [Five-order mock](discovery/five-order-mock-report.md)
 
 ## Acceptance and implementation
 
@@ -19,7 +19,13 @@ Gate D remains **HOLD**. Review through Software Summer `main` at `80a54aa` foun
 
 There are zero application acceptance passes and zero observed application test failures. The manually assigned mock outcomes illustrate rules, with no execution of S01, S10–S17 or other acceptance scenarios.
 
-## Buyer evidence review · 7 December 2026
+## D0 session review · 7 December 2026
+
+- The fresh local checkout was clean on `work` at `599a85e`. Git status, staged and unstaged diffs, refs, reflog, stash list and object checks showed no local handoff. Recovered it from `origin/order-assurance` at `24c1f28`, one commit beyond `80a54aa`, and checked it out on a new local `order-assurance` branch. The original `work` branch is preserved.
+- Checked repository files, history and the session attachment list for completed notes and dated founder decisions. The synthetic packet supports a discovery walkthrough. The last submitted record remains blank. A buyer-specific comparison and economics assessment remain unrun. Updated the dated criterion decisions, task register and this progress entry. [Gate D evidence](discovery/gate-d.md)
+- Checked relative links in the three edited documents, verified the carried-forward 57.5/100 rubric total and A$597/month planning threshold, and reviewed the local diff with `git diff --check`. Verified the specifications, mock fixtures and scenario records against the recovered baseline. S01.a–c remain **NOT RUN** and application defects cannot be assessed.
+
+## Prior buyer evidence review · 7 December 2026
 
 Reviewed the supplied template and checked the task attachments. No completed interview notes were available. The only documented comparison is the manual synthetic mock. The buyer's recurring incident, current control gap, export feasibility and economics remain unknown. A buyer-specific benchmark is pending a completed evidence record. Updated the gate record, task register and this progress note. [Evidence review](discovery/gate-d.md)
 
@@ -61,7 +67,7 @@ Reviewed the supplied template and checked the task attachments. No completed in
 
 ## Exact next action
 
-Complete one de-identified evidence record for a qualified Sydney packaging or hygiene wholesaler. Use existing interview notes if available, or run the [25-minute interview](discovery/buyer-interview-guide.md) once the founder agrees the outreach time box. Capture the most recent incident that escaped the current controls, whether it recurs, and whether complete exports with exact identifiers arrive before dispatch. A later P1 session requires a recorded founder-approved Gate D pass or separate, explicit `SYNTHETIC_PORTFOLIO_ONLY` authorisation. [Gate D decisions](discovery/gate-d.md)
+Complete one de-identified evidence record for a qualified Sydney packaging or hygiene wholesaler using existing interview notes or a founder-led conversation within an agreed outreach time box. Capture the most recent escaped incident, its discovery relative to dispatch, current controls, recurrence and impact, and whether the same cohort can be checked before dispatch using complete exports with exact identifiers. A later P1 session requires a recorded founder-approved Gate D pass or separate, explicit `SYNTHETIC_PORTFOLIO_ONLY` authorisation. [25-minute interview guide](discovery/buyer-interview-guide.md) · [Gate D decisions](discovery/gate-d.md)
 
 ## Effort and P2 prerequisites
 
