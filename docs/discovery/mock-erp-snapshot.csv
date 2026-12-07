@@ -1,0 +1,5 @@
+customer_id,po_number,erp_order_id,erp_line_id,sku,unit,quantity,status,acknowledged_revision
+C01,PO-001,SO-001,1,LINER-01,EA,10.0000,ACTIVE,1
+C01,PO-002,SO-002,1,LINER-01,EA,8.0000,ACTIVE,1
+C01,PO-003,SO-003,1,BOX-02,EA,12.0000,ACTIVE,1
+C01,PO-004,SO-004,1,TAPE-03,EA,5.0000,ACTIVE,1
