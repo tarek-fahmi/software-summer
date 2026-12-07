@@ -4,7 +4,7 @@
 
 ## Status
 
-Gate D remains **HOLD** after review of the recovered discovery handoff. The synthetic packet illustrates the proposed verification job. The last submission was a blank interview template, and the repository and session material yielded no completed interview record or dated founder approval. Interview completion, a recurring gap in current controls, timely aligned exports, comparative advantage and buyer economics remain unverified. The **57.5/100** planning hypothesis stands and the observed score remains unknown. [Dated gate review](discovery/gate-d.md) · [Interview guide](discovery/buyer-interview-guide.md) · [Five-order mock](discovery/five-order-mock-report.md)
+Gate D remains **HOLD** after review against the latest Software Summer `main` at `1b92ffb`. The commit records the earlier blank interview template. A recurring error that escapes current controls and complete exports for an exact check before dispatch remain unverified. The **57.5/100** planning hypothesis stands and the observed score remains unknown. [Dated gate review](discovery/gate-d.md) · [Interview guide](discovery/buyer-interview-guide.md) · [Five-order mock](discovery/five-order-mock-report.md)
 
 ## Acceptance and implementation
 
@@ -19,7 +19,13 @@ Gate D remains **HOLD** after review of the recovered discovery handoff. The syn
 
 There are zero application acceptance passes and zero observed application test failures. The manually assigned mock outcomes illustrate rules, with no execution of S01, S10–S17 or other acceptance scenarios.
 
-## D0 session review · 7 December 2026
+## Latest commit and buyer evidence check · 7 December 2026
+
+- `git ls-remote --symref origin HEAD 'refs/heads/*'` confirmed `main` at `1b92ffb` and `order-assurance` at `24c1f28`. Fetched both refs and based the local review branch `d0-buyer-evidence-review` on `main`. The initial `work` branch is preserved. `git show` and `git ls-tree -r --name-only HEAD` confirmed the latest commit changes three discovery records and adds no evidence file.
+- The session material, workspace file locations and targeted Drive filename search yielded no completed buyer record or dated founder approval. The review records the missing inputs for the incumbent, two substitutes, buyer economics and the observed rubric. Application acceptance remains **NOT RUN**. [Gate D results](discovery/gate-d.md)
+- `git diff --check` passed. A Python check verified 73 relative links, all nine dated criterion rows, the 57.5/100 planning rubric arithmetic and the A$597/month planning benefit threshold. The local diff covers only the gate record, progress and task register.
+
+## Prior D0 session review · 7 December 2026
 
 - The fresh local checkout was clean on `work` at `599a85e`. Git status, staged and unstaged diffs, refs, reflog, stash list and object checks showed no local handoff. Recovered it from `origin/order-assurance` at `24c1f28`, one commit beyond `80a54aa`, and checked it out on a new local `order-assurance` branch. The original `work` branch is preserved.
 - Checked repository files, history and the session attachment list for completed notes and dated founder decisions. The synthetic packet supports a discovery walkthrough. The last submitted record remains blank. A buyer-specific comparison and economics assessment remain unrun. Updated the dated criterion decisions, task register and this progress entry. [Gate D evidence](discovery/gate-d.md)
