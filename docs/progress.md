@@ -1,10 +1,10 @@
 # Order Assurance progress
 
-**7 December 2026 · D0 discovery follow-up · COMMERCIAL_GATED**
+**7 December 2026 · D0 first buyer experiment review · COMMERCIAL_GATED**
 
 ## Status
 
-Gate D remains **HOLD** after review against the latest Software Summer `main` at `1b92ffb`. The commit records the earlier blank interview template. A recurring error that escapes current controls and complete exports for an exact check before dispatch remain unverified. The **57.5/100** planning hypothesis stands and the observed score remains unknown. [Dated gate review](discovery/gate-d.md) · [Interview guide](discovery/buyer-interview-guide.md) · [Five-order mock](discovery/five-order-mock-report.md)
+Gate D remains **HOLD**. Verified Software Summer `origin/main` at `170e9c30bcc5b177c739a0e5569dc4aa20ecbf34`. The first buyer experiment is pending a completed, permissioned, de-identified record. Recurrence, incumbent coverage and feasibility of the exact check before dispatch remain unknown. The planning score is **57.5/100** and the observed score is unknown. [Dated gate review](discovery/gate-d.md) · [Interview guide](discovery/buyer-interview-guide.md) · [Five-order mock](discovery/five-order-mock-report.md)
 
 ## Acceptance and implementation
 
@@ -19,7 +19,14 @@ Gate D remains **HOLD** after review against the latest Software Summer `main` a
 
 There are zero application acceptance passes and zero observed application test failures. The manually assigned mock outcomes illustrate rules, with no execution of S01, S10–S17 or other acceptance scenarios.
 
-## Latest commit and buyer evidence check · 7 December 2026
+## First buyer experiment review · 7 December 2026
+
+- `git status --short --branch`, `git diff --name-only` and `git diff --cached --name-only` showed a clean initial checkout on `work` at `599a85e`. The first `git fetch origin main` could not reach the proxy from the command sandbox. The approved retry succeeded. `git rev-parse origin/main FETCH_HEAD`, `git ls-remote --symref origin HEAD 'refs/heads/*'` and GitHub's commit comparison verified the same base, `170e9c3`, with no advance since the supplied baseline.
+- `git worktree add --detach /workspace/software-summer-d0 origin/main` provided a clean review checkout. `git merge-base --is-ancestor 24c1f28 HEAD` confirmed that the other advertised branch, `order-assurance`, was already included. `git show --stat HEAD`, `git ls-tree -r --name-only HEAD`, `git log --all --oneline -- docs/discovery` and `git grep` checked the tree and discovery history. The latest commit updates the prior review. The material supplied with this request and the shared, scratch and library file locations contained no completed buyer record or dated founder decision.
+- Reviewed the five-order walkthrough as synthetic evidence. The incumbent remains **UNTESTED** and both substitutes still need to be identified and tested. No buyer economics were calculated. S01.a–c remain **NOT RUN** and P1 is unimplemented. [Criterion decisions](discovery/gate-d.md#criterion-decisions--7-december-2026)
+- `git diff --check` passed. A Python check verified 88 relative links and their heading anchors, the nine criterion rows, the 57.5/100 planning score, the A$597/month planning benefit floor and the 1.26-month payback at that floor. `git diff --name-only` and `git status --short` showed only the gate record, progress and task register changed in the review worktree.
+
+## Prior commit and buyer evidence check · 7 December 2026
 
 - `git ls-remote --symref origin HEAD 'refs/heads/*'` confirmed `main` at `1b92ffb` and `order-assurance` at `24c1f28`. Fetched both refs and based the local review branch `d0-buyer-evidence-review` on `main`. The initial `work` branch is preserved. `git show` and `git ls-tree -r --name-only HEAD` confirmed the latest commit changes three discovery records and adds no evidence file.
 - The session material, workspace file locations and targeted Drive filename search yielded no completed buyer record or dated founder approval. The review records the missing inputs for the incumbent, two substitutes, buyer economics and the observed rubric. Application acceptance remains **NOT RUN**. [Gate D results](discovery/gate-d.md)
@@ -73,7 +80,7 @@ Reviewed the supplied template and checked the task attachments. No completed in
 
 ## Exact next action
 
-Complete one de-identified evidence record for a qualified Sydney packaging or hygiene wholesaler using existing interview notes or a founder-led conversation within an agreed outreach time box. Capture the most recent escaped incident, its discovery relative to dispatch, current controls, recurrence and impact, and whether the same cohort can be checked before dispatch using complete exports with exact identifiers. A later P1 session requires a recorded founder-approved Gate D pass or separate, explicit `SYNTHETIC_PORTFOLIO_ONLY` authorisation. [25-minute interview guide](discovery/buyer-interview-guide.md) · [Gate D decisions](discovery/gate-d.md)
+Obtain one completed, permissioned, de-identified record for a qualified Sydney packaging or hygiene wholesaler. Use existing notes or a founder-led conversation within an agreed outreach time box. Capture the most recent escape, discovery relative to dispatch, what existing controls catch, recurrence and impact, and whether both sources can cover the same cohort with exact identifiers in time for review. Use the benchmark worksheet only if the record supports a recurring gap and plausible export path. [25-minute interview guide](discovery/buyer-interview-guide.md) · [Gate D decisions](discovery/gate-d.md)
 
 ## Effort and P2 prerequisites
 
