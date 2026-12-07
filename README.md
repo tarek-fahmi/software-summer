@@ -4,6 +4,7 @@ Order Assurance is a proposed read-only check of accepted wholesale purchase ord
 
 ## Start here
 
+- [Task planning register](docs/task-register.md)
 - [Current progress and acceptance status](docs/progress.md)
 - [Gate D evidence gaps and next validation experiment](docs/discovery/gate-d.md)
 - [Synthetic five-order report](docs/discovery/five-order-mock-report.md), with its [source order packet](docs/discovery/mock-source-orders.pdf) and [sales-order snapshot](docs/discovery/mock-erp-snapshot.csv)

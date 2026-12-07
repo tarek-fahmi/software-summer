@@ -1,0 +1,7 @@
+# Repository guidance
+
+- Start with `docs/task-register.md` and `docs/progress.md`, then read the linked specifications and applicable gate evidence for the task. Requirements in `docs/spec/02-mvp-requirements.md` govern functional scope. Acceptance scenarios in `docs/spec/03-user-stories-and-acceptance.md` govern testing.
+- Before work, verify the current authorisation mode, applicable gates, prerequisites, repository state and user instructions. Preserve existing changes and the supplied v0.2 specifications. Do not infer commercial approval.
+- Keep `docs/task-register.md` current whenever objectives, scope, dependencies, decisions, status or acceptance evidence change. Append dated material changes to its audit log, link evidence and update affected task rows. Record proposed changes and their decision status explicitly. Update `docs/progress.md` with detailed results and handoff. The register does not override the specifications or founder decisions.
+- Record individual scenario results as PASS, FAIL, DEFERRED or NOT RUN, with actual evidence and remaining scope. Never invent results or treat a partial scenario as complete. Link tests, commands and results in progress or a specific evidence record.
+- Use synthetic data only until the applicable real-data gate is authorised. Respect sprint boundaries, use exact identifiers and decimal arithmetic, and fail closed on incomplete evidence. Preserve the existing no-external-write constraints.
