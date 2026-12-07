@@ -19,6 +19,10 @@ Gate D remains **HOLD**. Verified Software Summer `origin/main` at `170e9c30bcc5
 
 There are zero application acceptance passes and zero observed application test failures. The manually assigned mock outcomes illustrate rules, with no execution of S01, S10–S17 or other acceptance scenarios.
 
+## Synthetic spreadsheet benchmark · 7 December 2026
+
+The basic lookup classified 3/5 orders correctly and the guarded spreadsheet classified 5/5 on the same synthetic cohort. The guard checks were exercised with six input mutations and the workbook formulas were verified after a LibreOffice round trip. Use the guarded sheet as a candidate substitute; the buyer's incumbent and practical alternatives still need a paired test. No application acceptance status or Gate D decision changed. [Benchmark results and follow-up](discovery/spreadsheet-benchmark.md)
+
 ## First buyer experiment review · 7 December 2026
 
 - `git status --short --branch`, `git diff --name-only` and `git diff --cached --name-only` showed a clean initial checkout on `work` at `599a85e`. The first `git fetch origin main` could not reach the proxy from the command sandbox. The approved retry succeeded. `git rev-parse origin/main FETCH_HEAD`, `git ls-remote --symref origin HEAD 'refs/heads/*'` and GitHub's commit comparison verified the same base, `170e9c3`, with no advance since the supplied baseline.
