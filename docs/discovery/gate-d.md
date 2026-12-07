@@ -2,26 +2,42 @@
 
 **7 December 2026 · COMMERCIAL_GATED · HOLD**
 
-The `work` branch contained the initial README and licence only at intake. The README describes the original order-entry concept. The v0.2 suite defines Order Assurance as a read-only, before-dispatch check of accepted customer POs against a sales-order snapshot. The suite records a 57.5/100 hypothesis score, an unknown observed score, and Gate D on hold. The checkout and supplied attachments contain no superseding gate record, founder approval, or explicit portfolio-only authorisation. [Product strategy](../spec/01-product-strategy.md) · [Risk and gate record](../spec/06-risk-and-validation.md)
+The 7 December 2026 review found no new commercial evidence that changes Gate D. The recorded **57.5/100** remains a planning hypothesis. A founder-approved Gate D pass is required to enter Phase 1 in commercial mode. Separate, explicit founder authorisation for `SYNTHETIC_PORTFOLIO_ONLY` would permit only that capped experiment. It would leave Gate D on hold. [Strategy and rubric](../spec/01-product-strategy.md) · [Gate record](../spec/06-risk-and-validation.md) · [Roadmap](../spec/05-implementation-roadmap.md)
 
-| Gate D requirement | Evidence at handoff | What would close the gap |
+## Evidence reviewed
+
+| Source and date | Evidence type | What it supports |
 |---|---|---|
-| Named buyer and specific job | The target is an owner or sales operations manager at a Sydney repeat-SKU wholesaler. The before-dispatch verification job is a hypothesis. | Record a qualified buyer, the frequency and impact of their actual problem, and how their team checks for it today. |
-| Lawful sample | A wholly synthetic sample and five-order mock are available for the research conversation. A representative export and its availability at the cut-off remain unverified. | Confirm that the chosen target workflow can provide complete, fresh, scope-aligned exports and exact IDs. Record sample provenance and permissions for any later validation. |
-| Specific, benchmarkable advantage against two practical substitutes | The strategy lists plausible alternatives and vendor descriptions. Access, suitability and comparative performance are unknown. | Define the same task and metrics for the incumbent workflow and two accessible substitutes. Record evidence of a specific gap and any access limitations. |
-| Plausible economics | The planning case assumes A$199/month and A$500 setup. No buyer-specific prep, review, rework, or already-caught error data are recorded. | Use buyer-grounded inputs to estimate incremental monthly benefit after export prep and exception review. Check benefit ≥3× the fee and setup payback ≤3 months. Separate labour savings from incremental avoided contribution loss or rework. |
-| Bounded scope and approved resources | The plan allows a local, synthetic, read-only prototype with a 20-hour/A$50 cap. No founder budget approval or agreed outreach commitment is recorded. | Record approved hours and cash, an outreach time box, and the local synthetic scope. Keep real data and irreversible actions outside the prototype. |
-| Rubric and decision | 57.5/100 is below the ≥70 threshold. No new evidence supports re-scoring. | Record sources and unknowns for each rating. Require ≥70 overall, every dimension ≥2, and a dated founder decision before P1. |
+| `8a6a150`, 7 Dec 2026, incorporating the mock dated 2 Dec 2026 | Recorded provenance and manual synthetic observation | The five-order report and its PDF/CSV use fictional records. Their locators, quantities, revisions and cut-off can be checked for the demo. Representative buyer data, actual export access and operating performance are unknown. [Mock report](five-order-mock-report.md) |
+| `ece628e` and `9078545`, 7 Dec 2026 | Planning and repository documentation added since handoff | Conditional sprint boundaries and navigation. No founder gate approval, buyer statement, budget decision, new sample provenance or substitute comparison. [Sprint playbook](../sprint-playbook.md) · [Project status](../../README.md) |
+| `1bd5e8c` and `80a54aa`, 7 Dec 2026 | Task register and repository instructions added since handoff | The register carries forward HOLD and the proposed conversation. The guidance describes how to keep evidence and the plan current. [Task register](../task-register.md) · [Repository guidance](../../AGENTS.md) |
+| v0.2 strategy, 7 Dec 2026 | Existing vendor capability claims and planning assumptions | Microsoft Business Central describes email intake and amendments. Other vendor references concern intake or order entry. Availability for this buyer, a like-for-like assurance comparison and comparative results are untested. A$199/month and A$500 setup are planning figures. [Strategy](../spec/01-product-strategy.md) |
 
-The five qualified interviews, two independent corroborations and paid or signed priced pilot are later Gate P criteria. Real-data controls and written customer acceptance belong to Gate R. [Gate definitions](../spec/06-risk-and-validation.md)
+No buyer statement or observed buyer workflow was available in the reviewed records. The review used the Git history and files through Software Summer `main` at `80a54aa`, plus a targeted Drive filename search on 7 Dec 2026 that returned no matches.
 
-## Cheapest next experiment
+## Buyer interview evidence review · 7 December 2026
 
-Run one 25-minute discovery conversation with an owner or sales operations manager at a Sydney packaging or hygiene wholesaler, ideally through an existing relationship or a permissioned introduction. This is an estimated A$0 incremental cash experiment if that access exists. It has not been run.
+The submitted interview template contained only prompts, and no completed notes were attached. The interview date and whether the interview took place are unknown.
 
-1. Ask how the last missed or incorrectly amended PO was discovered, how often it happens, and what the current ERP or manual control already catches. Record aggregate counts and time estimates separately from observed evidence.
-2. Walk through the [five-order mock](five-order-mock-report.md) in three minutes. Ask which result would change what the reviewer does before dispatch, and which checks would duplicate existing work.
-3. Ask whether PO and sales-order coverage can be declared at the same cut-off and whether exact customer, PO, SKU and unit IDs are available. Capture estimated export prep and reviewer time without requesting actual order records.
-4. Record date, buyer role, evidence level, baseline, remaining gap and next decision. If the buyer describes a repeatable unresolved problem and a workable export, benchmark that specific check against the incumbent workflow and two practical alternatives. If existing controls already solve it or the export is impractical, record that counterevidence and keep the gate on hold.
+- **Buyer-reported evidence.** No statements about an incident, recurrence, impact, mock feedback, exports or current controls were supplied.
+- **Direct observations.** The reviewed material includes the existing synthetic mock. No buyer workflow, dispatch decision or export was observed in the supplied material.
+- **Unknowns.** Buyer role and segment, what the incumbent caught or missed, effect before dispatch, recurrence and rework, cut-off and export completeness, exact identifiers, prep and review time, and access to alternatives.
 
-One conversation supplies a first signal for H01–H04. The gate decision still requires the evidence in the table. No outreach, substitute benchmark or priced-pilot discussion occurred during this handoff. [Experiments E1–E3](../spec/06-risk-and-validation.md)
+There is insufficient evidence to select a recurring problem or define a buyer-specific benchmark. A missed or incorrectly amended accepted PO that escapes current controls before dispatch remains the hypothesis to check. The incumbent and both substitutes remain **untested**. The criterion decisions and 57.5/100 hypothesis score still apply. [Interview guide](buyer-interview-guide.md)
+
+## Criterion decisions · 7 December 2026
+
+| Criterion | Result | Evidence still needed |
+|---|---|---|
+| Named buyer and specific verification job | **Unmet.** An owner or sales operations manager at a Sydney packaging or hygiene wholesaler is the target. The job is checking accepted POs and revisions against existing sales orders before dispatch. | Named business and buyer role with a specific recent incident, current control and consequence. |
+| Lawful sample and path to complete, timely exports with exact identifiers | **Partially evidenced.** The synthetic packet is available for discovery. Buyer export feasibility is unknown. | Identify who can attest both sources for the same cohort, the export and dispatch cut-offs, revision acknowledgement, and exact customer, PO, SKU and unit coverage. Keep customer records outside this experiment. |
+| Specific, benchmarkable advantage against two practical substitutes | **Unmet.** The candidate advantage is evidence-linked detection of an actionable exception missed by current controls while making coverage gaps visible. | Identify two options actually available to the buyer and benchmark the same task against them and the incumbent. All comparisons are **untested**. |
+| Monthly benefit ≥3× fee and setup payback ≤3 months | **Unmet.** Buyer inputs and an agreed price are unknown. A$199/month implies A$597/month in benefit before fee under the planning case. | Estimate incremental value after prep and review, then calculate setup payback using benefit after the monthly fee. |
+| Agreed outreach time box and founder approval for ≤20h/A$50 local synthetic prototype | **Unmet.** The cap is a planning constraint. The 25-minute conversation is proposed. | Record the agreed outreach time box, approved hours and cash, and dated founder approval for the local synthetic, read-only scope. |
+| ≥70/100 and every dimension ≥2, with dated founder approval | **Unmet.** The planning hypothesis remains 57.5/100. Observed ratings are unknown for benefit, differentiation, sales/trust, founder effort, data/adoption, risk and reach/recurrence. No dated founder approval was found. | Rate only where observations support it, then record the founder's decision. |
+
+Five qualified interviews, two independent corroborations and a paid or signed priced pilot are Gate P criteria. Gate R governs real-data readiness. [Gate definitions](../spec/06-risk-and-validation.md)
+
+## Smallest next experiment
+
+Complete one de-identified evidence record for a qualified Sydney packaging or hygiene wholesaler. Start with the last incident that escaped the incumbent check, when it was caught and whether it recurs. Include impact, what the mock would change, and whether the exact identifiers and complete export are available before dispatch. Use existing interview notes if available. If the conversation is still pending, agree the outreach time box and use the [25-minute guide](buyer-interview-guide.md). Keep buyer identities and order records outside the public repository. Select a benchmark once the record supports a specific recurring gap and a plausible export path. [Experiments E1–E3](../spec/06-risk-and-validation.md)

@@ -13,8 +13,9 @@ Task statuses mean **DONE** for a completed task with evidence, **ACTIVE** for w
 | Task | Status | Scope and references | Evidence and next action |
 |---|---|---|---|
 | D0 research handoff | DONE | Gate D gaps and synthetic mock, [strategy](spec/01-product-strategy.md), [validation](spec/06-risk-and-validation.md) | [Gate checklist](discovery/gate-d.md) and [five-order report](discovery/five-order-mock-report.md). No buyer discovery or commercial approval recorded. |
-| D0 discovery follow-up | PLANNED | Validate actual buyer problem, export feasibility and economics, and assess substitutes using [E1–E3](spec/06-risk-and-validation.md) | Run the [proposed buyer conversation](discovery/gate-d.md). Record evidence and founder decision. No conversation has been recorded. |
-| Gate D | HOLD | Requirements and founder decision in [risk and validation](spec/06-risk-and-validation.md) | Evidence, score and approval remain missing. The current 57.5 score is a hypothesis. See [gate checklist](discovery/gate-d.md). |
+| D0 discovery follow-up | DONE | Review new records and prepare the first buyer experiment using [E1–E3](spec/06-risk-and-validation.md) | [Dated review](discovery/gate-d.md), [25-minute guide](discovery/buyer-interview-guide.md) and [checks](progress.md). The research prep is complete. |
+| First buyer experiment | PLANNED | Test for recurring errors that escape current controls and a workable export path | Completion unverified. Complete one de-identified evidence record using existing interview notes, or use the [guide](discovery/buyer-interview-guide.md) if the interview is pending. [Evidence review](discovery/gate-d.md) |
+| Gate D | HOLD | Requirements and founder decision in [risk and validation](spec/06-risk-and-validation.md) | [7 December review](discovery/gate-d.md) found no basis for re-scoring or approval. The 57.5 score remains a hypothesis. |
 | P1 foundation | HOLD | F01, B01/B03 primitives, B05, S01.a/b and S01.c boundary predicate. [Requirements](spec/02-mvp-requirements.md), [scenarios](spec/03-user-stories-and-acceptance.md) | Requires Gate D pass or explicit separate synthetic portfolio authorisation. All targeted scenarios NOT RUN. [Progress](progress.md). |
 
 ## Future work
@@ -38,3 +39,5 @@ All entries are PLANNED and conditional. Read the [playbook](sprint-playbook.md)
 |---|---|---|
 | 2026-12-07 | Discovery handoff completed; P1 remains held. | [Gate checklist](discovery/gate-d.md), [progress and actual checks](progress.md). |
 | 2026-12-07 | Created this mutable task register and repository guidance at the founder's request. Recorded planned tasks and existing gate state. | No scope, gate or acceptance criteria changed. |
+| 2026-12-07 | Completed the discovery follow-up review and prepared the first buyer experiment. | [Gate D remains HOLD](discovery/gate-d.md). The [buyer guide](discovery/buyer-interview-guide.md) is ready and the interview is pending. Founder approval remains open. |
+| 2026-12-07 | Reviewed the submitted buyer interview template. All fields were blank. | [Evidence review](discovery/gate-d.md) records the missing inputs. Gate D remains HOLD and the first buyer experiment has no documented result. |

@@ -1,10 +1,10 @@
 # Order Assurance progress
 
-**7 December 2026 · Sprint P1 requested, held at discovery · COMMERCIAL_GATED**
+**7 December 2026 · D0 discovery follow-up · COMMERCIAL_GATED**
 
 ## Status
 
-Gate D remains **HOLD**. The v0.2 suite records a 57.5/100 planning hypothesis against a ≥70 threshold and no commercial approval. The initial Git checkout had only the historical README and licence, with no application, dependency files, repository instructions, or gate evidence. No later evidence, founder approval, or portfolio-only mode change was supplied. The authorised research handoff is complete. [Gate checklist and next experiment](discovery/gate-d.md) · [Five-order mock](discovery/five-order-mock-report.md)
+Gate D remains **HOLD**. Review through Software Summer `main` at `80a54aa` found planning and repository guidance added since `8a6a150`, with no new buyer evidence, sample provenance, substitute result, budget decision or dated founder approval. The **57.5/100** hypothesis score stands and the observed score remains unknown. The timed interview and blank evidence record are ready for founder use. The submitted buyer interview template contained only placeholders. Interview completion is unverified and no benchmark result was supplied. [Dated gate review](discovery/gate-d.md) · [Interview guide](discovery/buyer-interview-guide.md) · [Five-order mock](discovery/five-order-mock-report.md)
 
 ## Acceptance and implementation
 
@@ -19,7 +19,18 @@ Gate D remains **HOLD**. The v0.2 suite records a 57.5/100 planning hypothesis a
 
 There are zero application acceptance passes and zero observed application test failures. The manually assigned mock outcomes illustrate rules, with no execution of S01, S10–S17 or other acceptance scenarios.
 
-## Checks
+## Buyer evidence review · 7 December 2026
+
+Reviewed the supplied template and checked the task attachments. No completed interview notes were available. The only documented comparison is the manual synthetic mock. The buyer's recurring incident, current control gap, export feasibility and economics remain unknown. A buyer-specific benchmark is pending a completed evidence record. Updated the gate record, task register and this progress note. [Evidence review](discovery/gate-d.md)
+
+## D0 follow-up checks
+
+- Checked Git status, staged and unstaged diffs, applicable repository guidance and history from `8a6a150` to `80a54aa`. Software Summer's discovery branch fast-forwarded to the verified `main` tip. Reviewed the four intervening commits for gate evidence and found planning and navigation updates.
+- Compared the seven specification files and the three mock files byte-for-byte with their versions in `8a6a150`. Re-read the discovery handoff and checked the existing PDF and CSV against the walkthrough with `pdfinfo`, `pdftotext -layout` and Python. Verified six PDF pages, four CSV data rows, five distinct in-window source keys, exact key separation, the quantity delta, the revision acknowledgement and the Sydney cut-off and grace arithmetic.
+- Python verified 97 relative Markdown links across 15 files, the 25-minute agenda and three-minute walkthrough, the A$597/month planning threshold and the 57.5/100 rubric arithmetic. Final diff review and `git diff --check` passed for the four discovery documentation files.
+- Application tests, lint, type checking and build were **NOT RUN**. P1 remains held and the repository has no application scaffold.
+
+## Original handoff checks
 
 - `unzip -t <supplied archive>` and Python byte comparison of the seven copied files against the ZIP members. Archive integrity and all seven byte-identical copies verified.
 - `pdfinfo docs/discovery/mock-source-orders.pdf` and `pdftotext -layout docs/discovery/mock-source-orders.pdf -`. The packet opens as a six-page, text-native PDF. A one-off Python check verified citations against the PDF/CSV, window and grace calculations, Sydney cut-off, exact customer/PO distinction, quantity delta, revision acknowledgement and five-key totals.
@@ -27,7 +38,14 @@ There are zero application acceptance passes and zero observed application test 
 - `git diff --cached --check` and staged diff review checked whitespace and verified the changes are limited to documentation and mock evidence.
 - Dependency install, application tests, lint, type checking and build were not run. Gate D prevented scaffolding, and the repository has no application or dependency scripts.
 
-## Files added
+## D0 follow-up files
+
+- [Gate D](discovery/gate-d.md) records the evidence search, dated criterion decisions and next experiment.
+- [Buyer interview guide](discovery/buyer-interview-guide.md) expands the original outline with a timed script, evidence record and benchmark worksheet.
+- [Task register](task-register.md) reconciles completed preparation with the pending buyer experiment and held gate.
+- This progress record documents the checks and authorisation dependencies.
+
+## Original handoff files added
 
 - `docs/spec/` contains the seven original v0.2 documents under their supplied filenames.
 - `docs/discovery/gate-d.md` records the evidence gaps and lowest-cost follow-up.
@@ -40,6 +58,10 @@ There are zero application acceptance passes and zero observed application test 
 - Proposed clarification for P5. B05 describes receipts before `as_of` as eligible and receipts after `as_of` as waiting, with no explicit classification for equality. Preserve the inclusive start/exclusive end of the separate cohort window. Clarify exact `as_of` equality and test both default and zero grace before enabling missing-order logic. A conservative proposal is to defer an absence claim at equality pending a later snapshot. No rule was changed. [Requirements](spec/02-mvp-requirements.md) · [Scenarios](spec/03-user-stories-and-acceptance.md)
 - Roadmap accounting needs founder confirmation before M. Its phase table labels 60h base + 15h contingency as M while the envelope and sprint map count that as total including P. Proposed reading is 44h + 11h incremental M, 75h planned total, 80h total hard cap. There is no effect on the P1 allocation. [Roadmap](spec/05-implementation-roadmap.md)
 - The outstanding commercial risks are unmeasured recurring pain and net value, unknown differentiation and unverified complete exports. Application defects cannot be assessed until implementation. [Risk register](spec/06-risk-and-validation.md)
+
+## Exact next action
+
+Complete one de-identified evidence record for a qualified Sydney packaging or hygiene wholesaler. Use existing interview notes if available, or run the [25-minute interview](discovery/buyer-interview-guide.md) once the founder agrees the outreach time box. Capture the most recent incident that escaped the current controls, whether it recurs, and whether complete exports with exact identifiers arrive before dispatch. A later P1 session requires a recorded founder-approved Gate D pass or separate, explicit `SYNTHETIC_PORTFOLIO_ONLY` authorisation. [Gate D decisions](discovery/gate-d.md)
 
 ## Effort and P2 prerequisites
 
